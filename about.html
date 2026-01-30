@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - Book Recommender System</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Georgia&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: black;
+            font-family: 'Georgia', serif;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            margin-bottom: 0;
+            background-color: #00a65a;
+            border: none;
+        }
+
+        .navbar-brand,
+        .nav > li > a {
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .nav > li > a:hover {
+            background-color: #008d4c !important;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-top: 20px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .content-container {
+            padding: 30px 20px;
+        }
+
+        img {
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <a class="navbar-brand">My Book Recommender</a>
+            </div>
+            <ul class="nav navbar-nav">
+                <li><a href="/">Home</a></li>
+                <li><a href="/recommend">Recommend</a></li>
+                <li class="active"><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container content-container">
+        <!-- Image Section -->
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <img src="{{ url_for('static', filename='librarybook.jpg') }}" class="img-responsive" style="margin: auto; width: 100%; max-height: 300px; object-fit: cover;">
+            </div>
+        </div>
+
+        <!-- Text Section -->
+        <div class="row">
+            <div class="col-md-12">
+                <h1>About This App</h1>
+                <p>
+                    Our Book Recommender System helps users discover books they’ll love based on their reading preferences. With a large and diverse dataset, the system intelligently suggests top-rated and popular books tailored to the user's taste.
+                </p>
+                <p>
+                    Unlike other apps, our recommender is lightweight, fast, and simple to use. It’s designed for both casual readers and book enthusiasts, and delivers personalized recommendations without overwhelming the user.
+                </p>
+                <p>
+                    This app stands out by combining intuitive design with machine learning power, offering relevant and quality recommendations instantly. It's a perfect starting point for anyone looking to explore new books efficiently.
+                </p>
+                <p>
+                    Join us and make your reading journey smarter, faster, and more enjoyable!
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
